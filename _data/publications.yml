@@ -1,5 +1,11 @@
 main:
 
+  - title: Your Pre-trained LLM is Secretly an Unsupervised Confidence Calibrator
+    authors: Beier Luo, <strong>Shuoyuan Wang</strong>, Sharon Li, Hongxin Wei
+    conference: NeurIPS, 2025
+    pdf: https://openreview.net/forum?id=I4PJYZvfW5
+    code: https://github.com/ml-stat-Sustech/Disagreement-Aware-Calibration
+
   - title: Understanding and Mitigating Miscalibration in Prompt Tuning for Vision-Language Models
     authors: <strong>Shuoyuan Wang</strong>, Yixuan Li, Hongxin Wei
     conference: ICML, 2025
@@ -32,4 +38,3 @@ main:
     # notes: Oral Presentation
     # image: ./assets/img/har.png
     # conference_short: Ubicomp/IMWUT
-
