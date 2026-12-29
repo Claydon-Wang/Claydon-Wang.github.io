@@ -9,9 +9,9 @@ email: claytonwang0205@gmail.com
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: minimal light
-description: The Minimal Light is a simple and elegant jekyll theme for academic personal homepage.
-canonical: https://minimal-light-theme.yliu.me/
+keywords: Shuoyuan Wang, SUSTech, coding agents, agent memory, decision-making, confidence calibration
+description: Shuoyuan Wang is a Ph.D. student at SUSTech studying decision-making and memory in AI agents and confidence calibration in reasoning and vision-language models.
+canonical: https://claydon-wang.github.io/
 
 # Links 
 # If you don't need one of them, you may delete the corresponding line.
@@ -24,7 +24,7 @@ github_link: https://github.com/Claydon-Wang
 # Images (e.g., your profile picture and your website's favicon) 
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively. 
 clayton: ./assets/img/clayton.jpg
-favicon: ./assets/img/panda.jpg 
+favicon: ./assets/img/panda.png
 favicon_dark: ./assets/img/panda.png
 
 # Footnote

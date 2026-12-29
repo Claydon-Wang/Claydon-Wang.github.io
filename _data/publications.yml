@@ -1,5 +1,16 @@
 main:
 
+  - title: On the Pitfalls of Verbalized Confidence Priors for Calibrating Large Reasoning Models
+    authors: <strong>Shuoyuan Wang</strong>, Beier Luo, Hao Zeng, Chengyao Yu, Songxin Zhang, Zejian Xie, Bingyi Jing, Hongxin Wei
+    conference: ICLR, 2027
+    pdf: https://arxiv.org/pdf/2609.32470
+    code: https://github.com/ml-stat-Sustech/verbalized-confidence-training
+
+  - title: "MemDev-Bench: Does Memory Help Code Agents? Benchmarking Memory Systems over Real Repository Histories"
+    authors: Guorui Chen, Tao Liu, Zhenzhen Huang, Yidan Zhang, Liyu Jiang, <strong>Shuoyuan Wang</strong>, Hanchen Sun, Xu He, Dong Li, Yihan Hu, Jianye Hao, Lei Feng
+    conference: ICLR, 2027
+    pdf: https://arxiv.org/pdf/2610.27524
+
   - title: Your Pre-trained LLM is Secretly an Unsupervised Confidence Calibrator
     authors: Beier Luo, <strong>Shuoyuan Wang</strong>, Sharon Li, Hongxin Wei
     conference: NeurIPS, 2025
