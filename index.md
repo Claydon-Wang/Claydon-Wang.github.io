@@ -8,9 +8,11 @@ I am a Ph.D. student at Southern University of Science and Technology, advised b
 
 ## Research Interests
 
-I study **memory and decision-making in AI agents**. When should a coding agent reuse what it learned from earlier tasks, and when should it seek new evidence?
+**Agent memory and decision-making.** When should coding agents reuse past experience, and when should they seek new evidence?
 
-I also study **confidence calibration** in large reasoning models and vision-language models, with a focus on how training affects the reliability of their confidence estimates.
+**Data synthesis.** I build coding tasks from repository histories and generate scientific image captions grounded in domain knowledge.
+
+**Confidence calibration.** I study how post-training affects the reliability of confidence estimates in reasoning and vision-language models.
 
 ## Selected Publications {#publications}
 
