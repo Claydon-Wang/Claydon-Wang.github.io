@@ -13,11 +13,11 @@
 
 body {
   --paper: #fff;
-  --ink: #162c41;
-  --text: #334454;
-  --muted: #526272;
-  --accent: #006b71;
-  --rule: #dbe2e7;
+  --ink: #19263f;
+  --text: #323b4d;
+  --muted: #515c70;
+  --accent: #294f91;
+  --rule: #dce1ea;
   margin: 0;
   font: 1.125rem/1.6 "Source Sans 3", sans-serif;
   color: var(--text);
@@ -26,11 +26,11 @@ body {
 }
 @media (prefers-color-scheme: dark) {
   body.auto-theme {
-    --paper: #121b24;
+    --paper: #141822;
     --ink: #eef4fb;
     --text: #d4dfe9;
     --muted: #b7c6d4;
-    --accent: #79d9d4;
+    --accent: #a7c4ff;
     --rule: #364551;
   }
 }
