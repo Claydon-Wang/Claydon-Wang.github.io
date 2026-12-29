@@ -1,13 +1,13 @@
 main:
 
   - title: "MarsRetrieval: Benchmarking Vision-Language Models for Planetary-Scale Geospatial Retrieval on Mars"
-    authors: <strong>Shuoyuan Wang</strong>, Yutong Wang, Hongxin Wei
+    authors: <strong>Shuoyuan Wang</strong>, Yiran Wang, Hongxin Wei
     conference: arXiv
     pdf: https://arxiv.org/abs/2602.13961
     code: https://github.com/ml-stat-Sustech/MarsRetrieval
 
   - title: Natural Language-Driven Global Mapping of Martian Landforms
-    authors: Yutong Wang, <strong>Shuoyuan Wang</strong>, Ziang Wei, Zhaoran Wei, Jiannan Zhao, Zhonghua Yao, Zejian Xie, Songxin Zhang, JunHuang, Bingyi Jing, Hongxin Wei
+    authors: Yiran Wang, <strong>Shuoyuan Wang</strong>, Zhaoran Wei, Jiannan Zhao, Zhonghua Yao, Zejian Xie, Songxin Zhang, Jun Huang, Bingyi Jing, Hongxin Wei
     conference: arXiv
     pdf: https://arxiv.org/abs/2601.15949
 

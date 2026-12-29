@@ -32,7 +32,7 @@
           <nav aria-label="Profile links">
             {% if site.google_scholar %}<a href="{{ site.google_scholar | escape }}">Google Scholar</a>{% endif %}
             {% if site.github_link %}<a href="{{ site.github_link }}">GitHub</a>{% endif %}
-            {% if site.cv_link %}<a href="{{ site.cv_link }}">CV</a>{% endif %}
+            {% if site.cv_link %}<a href="{{ site.cv_link }}" aria-label="CV (Chinese, PDF)" title="Chinese CV (PDF)">CV</a>{% endif %}
             {% if site.linkedin %}<a href="{{ site.linkedin }}">LinkedIn</a>{% endif %}
             {% if site.twitter %}<a href="{{ site.twitter }}">Twitter</a>{% endif %}
           </nav>
