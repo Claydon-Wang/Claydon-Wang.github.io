@@ -1,0 +1,18 @@
+<ol class="papers">
+{% for paper in include.papers %}
+  <li>
+    <h3>{% if paper.pdf %}<a href="{{ paper.pdf | escape }}">{{ paper.title | escape }}</a>{% else %}{{ paper.title | escape }}{% endif %}</h3>
+    {% assign authors = paper.authors | split: ", " %}
+    <p class="authors">{% for author in authors %}<span>{{ author }}{% unless forloop.last %},{% endunless %}</span> {% endfor %}</p>
+    <div class="details">
+      <span class="venue">{{ paper.conference | replace: ", ", " " }}</span>
+      {% if paper.pdf %}<a href="{{ paper.pdf | escape }}">{% if paper.pdf contains '/pdf/' %}PDF{% else %}Paper{% endif %}</a>{% endif %}
+      {% if paper.code %}<a href="{{ paper.code }}">Code</a>{% endif %}
+      {% if paper.page %}<a href="{{ paper.page }}">Project</a>{% endif %}
+      {% if paper.bibtex %}<a href="{{ paper.bibtex }}">BibTeX</a>{% endif %}
+      {% if paper.notes %}<span>{{ paper.notes }}</span>{% endif %}
+      {{ paper.others }}
+    </div>
+  </li>
+{% endfor %}
+</ol>
